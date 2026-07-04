@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Website visibility audit and SEO action plan for Ace Carpet Cleaning & Pest Control, Brisbane & Ipswich.">
+<title>Ace Carpet & Pest - Website Visibility Audit & Action Plan</title>
+<style>
+  .doc{
+    --ink:#12222b; --muted:#5a6b73; --line:#e2e8ea;
+    --teal:#0f7c8a; --teal-dark:#0a5d68; --teal-soft:#e6f3f4;
+    --gold:#c98a2b; --gold-soft:#fdf3e2;
+    --red:#c0392b; --red-soft:#fbeae8;
+    --green:#2e7d54; --green-soft:#e7f4ec;
+    --amber:#b7791f; --amber-soft:#fbf1dd;
+    --bg:#f6f8f9; --card:#ffffff;
+    background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; font-size:16px; min-height:100vh;
+  }
+  .doc *{box-sizing:border-box;}
+  .doc .wrap{max-width:860px; margin:0 auto; padding:0 20px 80px;}
+  .doc .hero{
+    background:linear-gradient(135deg,var(--teal-dark),var(--teal));
+    color:#fff; padding:54px 20px 46px; text-align:center;
+  }
+  .doc .hero .kicker{text-transform:uppercase; letter-spacing:.18em; font-size:12px; opacity:.85; margin:0 0 14px;}
+  .doc .hero h1{margin:0 0 12px; font-size:30px; line-height:1.25; text-wrap:balance;}
+  .doc .hero p{margin:6px auto 0; max-width:620px; opacity:.95; font-size:16px;}
+  .doc .hero .meta{margin-top:22px; font-size:13px; opacity:.8;}
+  .doc .scoreband{
+    max-width:860px; margin:-30px auto 0; padding:0 20px; position:relative; z-index:2;
+    display:flex; gap:14px; flex-wrap:wrap; justify-content:center;
+  }
+  .doc .scorecard{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:18px 22px; text-align:center; box-shadow:0 8px 24px rgba(15,60,68,.08); flex:1; min-width:150px;
+  }
+  .doc .scorecard .num{font-size:26px; font-weight:700; color:var(--teal-dark); line-height:1;}
+  .doc .scorecard .lbl{font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; margin-top:8px;}
+  .doc h2.sec{font-size:22px; margin:46px 0 6px; padding-top:10px; text-wrap:balance;}
+  .doc .sec-sub{color:var(--muted); margin:0 0 20px; font-size:15px;}
+  .doc .card{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:22px 24px; margin:16px 0; box-shadow:0 2px 10px rgba(15,60,68,.04);
+  }
+  .doc .card h3{margin:0 0 6px; font-size:18px; display:flex; align-items:center; gap:10px; flex-wrap:wrap;}
+  .doc .card .why{color:var(--muted); margin:8px 0 14px; font-size:15px;}
+  .doc .tag{
+    display:inline-block; font-size:11px; font-weight:700; letter-spacing:.05em; text-transform:uppercase;
+    padding:4px 10px; border-radius:999px; white-space:nowrap;
+  }
+  .doc .t-crit{background:var(--red-soft); color:var(--red);}
+  .doc .t-week{background:var(--amber-soft); color:var(--amber);}
+  .doc .t-month{background:var(--teal-soft); color:var(--teal-dark);}
+  .doc .t-win{background:var(--green-soft); color:var(--green);}
+  .doc .num-badge{
+    display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px;
+    background:var(--teal); color:#fff; border-radius:50%; font-size:14px; font-weight:700; flex:none;
+  }
+  .doc .todo{background:var(--teal-soft); border-radius:10px; padding:14px 16px; margin-top:12px;}
+  .doc .todo .todo-h{font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--teal-dark); margin:0 0 8px;}
+  .doc .todo ol,.doc .todo ul{margin:0; padding-left:20px;}
+  .doc .todo li{margin:5px 0;}
+  .doc code{background:#eef2f3; padding:2px 7px; border-radius:5px; font-size:13px; font-family:"SF Mono",Menlo,Consolas,monospace; color:var(--teal-dark); word-break:break-word;}
+  .doc .swap{border-left:3px solid var(--line); padding-left:14px; margin:12px 0; font-size:14px;}
+  .doc .swap .bad{color:var(--red);}
+  .doc .swap .good{color:var(--green);}
+  .doc .swap .lbl2{font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); display:block; margin-top:8px;}
+  .doc .win-list{list-style:none; padding:0; margin:0;}
+  .doc .win-list li{
+    background:var(--card); border:1px solid var(--line); border-radius:10px;
+    padding:12px 16px; margin:8px 0; display:flex; gap:12px; align-items:flex-start;
+  }
+  .doc .win-list .chk{color:var(--green); font-weight:700; flex:none;}
+  .doc .good-list{list-style:none; padding:0; margin:14px 0;}
+  .doc .good-list li{padding:7px 0 7px 28px; position:relative; border-bottom:1px solid var(--line);}
+  .doc .good-list li:last-child{border-bottom:none;}
+  .doc .good-list li:before{content:"✓"; position:absolute; left:0; color:var(--green); font-weight:700;}
+  .doc .timeline{border-left:2px solid var(--teal-soft); padding-left:22px; margin:16px 0;}
+  .doc .timeline .t-item{margin-bottom:18px; position:relative;}
+  .doc .timeline .t-item:before{content:""; position:absolute; left:-29px; top:4px; width:12px; height:12px; border-radius:50%; background:var(--teal); border:3px solid #fff;}
+  .doc .timeline .t-when{font-weight:700; color:var(--teal-dark); font-size:14px;}
+  .doc .note{background:var(--gold-soft); border:1px solid #f0dcb6; border-radius:12px; padding:16px 18px; margin:16px 0; font-size:14px;}
+  .doc .note strong{color:var(--gold);}
+  .doc footer{text-align:center; color:var(--muted); font-size:13px; margin-top:50px; padding-top:24px; border-top:1px solid var(--line);}
+  @media (max-width:520px){ .doc .hero h1{font-size:24px;} .doc h2.sec{font-size:19px;} }
+</style>
+</head>
+<body>
+<div class="doc">
+
+<div class="hero">
+  <p class="kicker">Website Visibility Audit &amp; Action Plan</p>
+  <h1>Ace Carpet Cleaning &amp; Pest Control</h1>
+  <p>A plain-English review of your website and a step-by-step plan to get you found on Google, Bing, and AI assistants like ChatGPT and Claude - across Brisbane &amp; Ipswich.</p>
+  <p class="meta">Prepared for Steve &nbsp;&bull;&nbsp; acecarpetcleaningandpest.com.au</p>
+</div>
+
+<div class="scoreband">
+  <div class="scorecard"><div class="num">Live &amp; Secure</div><div class="lbl">Site status</div></div>
+  <div class="scorecard"><div class="num">Verified</div><div class="lbl">Google &amp; Bing</div></div>
+  <div class="scorecard"><div class="num">9 fixes</div><div class="lbl">To climb rankings</div></div>
+</div>
+
+<div class="wrap">
+
+  <h2 class="sec">The short version</h2>
+  <p class="sec-sub">What this document is, in one breath.</p>
+  <div class="card">
+    <p style="margin-top:0;">Your website is <em>built well and running</em> - it's live, secure, loads on mobile, and your service pages have solid, detailed content. You're now verified on both Google Search Console and Bing, so the search engines know the site exists. That's the foundation done.</p>
+    <p>What's holding you back from <em>ranking</em> and being <em>recommended by AI</em> is a handful of behind-the-scenes details: the little text that shows up in Google results, telling Google (in the website's code) that you're a local Brisbane/Ipswich business, and making the most of the pieces that matter most for a local service business - your Google Business Profile and reviews.</p>
+    <p style="margin-bottom:0;">The good news: every item below is fixable, most in minutes, and none of it requires rebuilding anything. Work top to bottom and you'll steadily climb.</p>
+  </div>
+
+  <h2 class="sec">What's already working</h2>
+  <p class="sec-sub">Credit where it's due - these are done and solid.</p>
+  <div class="card">
+    <ul class="good-list">
+      <li>Website is live, secure (HTTPS padlock), and loads properly on mobile</li>
+      <li>Verified on Google Search Console <em>and</em> Bing Webmaster Tools</li>
+      <li>Sitemap is generating correctly and submitted</li>
+      <li>Clean, tidy web addresses (yoursite.com/carpet-cleaning, /pest-control)</li>
+      <li>Service pages have strong, detailed content (~1,900 words each - Google likes this)</li>
+      <li>Images have proper descriptions (alt text) behind the scenes</li>
+      <li>SEO tool (Yoast) is installed and working</li>
+      <li>Page titles &amp; descriptions freshly updated with your services + locations</li>
+    </ul>
+  </div>
+
+  <h2 class="sec">Fix first - these matter most</h2>
+  <p class="sec-sub">The biggest wins for getting found. Start here.</p>
+
+  <div class="card">
+    <h3><span class="num-badge">1</span> Fully optimise your Google Business Profile <span class="tag t-crit">Critical</span></h3>
+    <p class="why">You've already got a Google Business Profile - great, that's the foundation. For a local service business <em>this listing is the single most important thing</em>, more than the website itself. But a half-filled profile barely ranks. The businesses that win the map pack are the ones that are 100% complete and kept active. Let's make yours one of them.</p>
+    <div class="todo">
+      <p class="todo-h">What to do - check each box in your profile</p>
+      <ol>
+        <li>Sign in at <code>google.com/business</code> and open your listing</li>
+        <li><strong>Categories:</strong> make sure both <em>"Carpet cleaning service"</em> and <em>"Pest control service"</em> are added</li>
+        <li><strong>Service areas:</strong> list every suburb you cover across Brisbane &amp; Ipswich</li>
+        <li><strong>Hours &amp; phone:</strong> confirm they're correct and match the website exactly</li>
+        <li><strong>Photos:</strong> add fresh before/after shots, the van, equipment, and logo - profiles with photos get far more calls</li>
+        <li><strong>Services list:</strong> add each service (steam cleaning, stain removal, end-of-lease pest, flea/ant/cockroach) with a short description</li>
+        <li><strong>Keep it active:</strong> post an update or photo every couple of weeks - Google rewards active profiles</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num-badge">2</span> Fill in the text Google shows under your links <span class="tag t-crit">Critical</span></h3>
+    <p class="why">The little grey description under your site in search results is prime advertising space - it's the sentence that convinces someone to click <em>you</em> instead of a competitor. Make sure every page has a real one (not just its name).</p>
+    <div class="swap">
+      <span class="lbl2">A good homepage example</span>
+      <span class="good">Title: Carpet Cleaning &amp; Pest Control Brisbane &amp; Ipswich | Ace</span><br>
+      <span class="good">Description: Professional carpet steam cleaning and end-of-lease pest control across Brisbane &amp; Ipswich. Free quotes, bond-back peace of mind. Call today.</span>
+    </div>
+    <div class="todo">
+      <p class="todo-h">What to do (repeat for each page)</p>
+      <ol>
+        <li>In WordPress, open <strong>Pages</strong> and click to edit the page</li>
+        <li>Scroll <em>below</em> the content to the <strong>Yoast SEO</strong> box</li>
+        <li>Fill in the <strong>SEO title</strong> and <strong>Meta description</strong> fields</li>
+        <li>Include the service + a location word (Brisbane, Ipswich, or a suburb) in each</li>
+        <li>Click <strong>Update</strong>. Do this for: Home, Carpet Cleaning, Pest Control, and Pricing</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num-badge">3</span> Tell Google you're a local business (schema) <span class="tag t-crit">Critical</span></h3>
+    <p class="why">Behind the scenes, your site doesn't yet carry a "Local Business" tag - the code that officially tells Google (and AI) your business name, phone, service area, and hours in a language they trust. Adding it makes you eligible for the map pack, star ratings in results, and being quoted by AI assistants.</p>
+    <div class="todo">
+      <p class="todo-h">What to do</p>
+      <ol>
+        <li>In Yoast, turn on the <strong>Local SEO</strong> feature (Yoast &rarr; Settings &rarr; Local SEO) - or install a free "Local Business schema" plugin</li>
+        <li>Enter business name, address (or service-area if you don't take walk-ins), phone, hours, and business type</li>
+        <li>Save - it adds the hidden tags automatically, no coding needed</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num-badge">4</span> Pick one web address - www or plain <span class="tag t-crit">Critical</span></h3>
+    <p class="why">Your site currently answers to both <code>www.acecarpet...</code> and <code>acecarpet...</code> (no www) as two separate copies. Google treats these as two different sites and splits your ranking strength between them. You want one to automatically forward to the other so all your credit pools in one place.</p>
+    <div class="todo">
+      <p class="todo-h">What to do</p>
+      <ol>
+        <li>Choose the <strong>non-www</strong> version <code>acecarpetcleaningandpest.com.au</code> (it's the one already verified)</li>
+        <li>Ask your hosting provider (or site manager) to set a <strong>301 redirect</strong> from www to non-www</li>
+        <li>This is a 2-minute job for whoever hosts the site</li>
+      </ol>
+    </div>
+  </div>
+
+  <h2 class="sec">Do this week</h2>
+  <p class="sec-sub">Quick, high-value follow-ups.</p>
+
+  <div class="card">
+    <h3><span class="num-badge">5</span> Start collecting Google reviews <span class="tag t-week">This week</span></h3>
+    <p class="why">Reviews are the number-one factor in whether you show up (and get chosen) for local searches - and AI assistants lean heavily on them when recommending a business. Even 10-15 genuine reviews makes a real difference.</p>
+    <div class="todo">
+      <p class="todo-h">What to do</p>
+      <ol>
+        <li>Grab your "review link" from your Google Business Profile</li>
+        <li>Text or email it to every happy customer right after the job: "Would you mind leaving us a quick Google review? Here's the link."</li>
+        <li>Aim for a steady trickle - a few a week beats a one-off burst</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num-badge">6</span> Delete the leftover "Hello World" post <span class="tag t-week">This week</span></h3>
+    <p class="why">Your site still has the default sample blog post ("Hello World") that WordPress ships with. It looks unfinished to visitors and to Google. One-minute cleanup.</p>
+    <div class="todo">
+      <p class="todo-h">What to do</p>
+      <ol>
+        <li>WordPress &rarr; <strong>Posts</strong> &rarr; hover "Hello World" &rarr; <strong>Trash</strong></li>
+      </ol>
+    </div>
+  </div>
+
+  <h2 class="sec">Do this month</h2>
+  <p class="sec-sub">These build lasting authority and AI visibility.</p>
+
+  <div class="card">
+    <h3><span class="num-badge">7</span> Get listed in local directories <span class="tag t-month">This month</span></h3>
+    <p class="why">AI assistants like ChatGPT and Claude, plus Google, build trust by seeing your business listed consistently across the web. The exact same business name, address, and phone number everywhere is what counts.</p>
+    <div class="todo">
+      <p class="todo-h">What to do - claim a free listing on each</p>
+      <ul>
+        <li>True Local, Yellow Pages AU, Yelp, Hotfrog, Brownbook</li>
+        <li>A Facebook business page (if not already)</li>
+        <li>Use the <em>identical</em> business name, phone, and service area on every one</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num-badge">8</span> Add an FAQ section to each service page <span class="tag t-month">This month</span></h3>
+    <p class="why">Question-and-answer content is gold for both Google (it can win the answer box) and AI assistants (they quote clear FAQs directly). It also answers real customer worries before they call.</p>
+    <div class="todo">
+      <p class="todo-h">What to do</p>
+      <ul>
+        <li>Add 4-6 real questions to the Carpet Cleaning and Pest Control pages, e.g. <em>"How long does carpet take to dry?"</em>, <em>"Do you guarantee bond-back pest control?"</em>, <em>"Which suburbs do you cover?"</em></li>
+        <li>Answer each plainly in 2-3 sentences</li>
+        <li>Use Yoast's FAQ block so it's tagged for Google automatically</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num-badge">9</span> Add a pricing estimate calculator <span class="tag t-month">This month</span></h3>
+    <p class="why">A simple "get an instant estimate" tool is a quiet superpower. It keeps people on your page longer (a ranking signal), captures leads while they're deciding, and gives you something competitors don't have - the kind of genuinely useful feature that earns links and AI mentions.</p>
+    <div class="todo">
+      <p class="todo-h">What to do</p>
+      <ul>
+        <li>Let visitors pick service + number of rooms/size and see a ballpark price range</li>
+        <li>End with a "Get exact quote" button that captures their details</li>
+        <li>Can be built with a WordPress form/calculator plugin - no custom coding</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="sec">Fastest wins (under 30 min each)</h2>
+  <p class="sec-sub">If you only have an hour, do these.</p>
+  <ul class="win-list">
+    <li><span class="chk">&#10003;</span><span>Make sure every page has a real title &amp; description in Yoast (item 2)</span></li>
+    <li><span class="chk">&#10003;</span><span>Delete the "Hello World" post (item 6)</span></li>
+    <li><span class="chk">&#10003;</span><span>Do the optimise pass on your Google Business Profile (item 1)</span></li>
+    <li><span class="chk">&#10003;</span><span>Send your Google review link to 5 recent happy customers (item 5)</span></li>
+  </ul>
+
+  <h2 class="sec">Getting found on ChatGPT &amp; Claude</h2>
+  <p class="sec-sub">How AI assistants decide who to recommend - and how you get on the list.</p>
+  <div class="card">
+    <p style="margin-top:0;">When someone asks ChatGPT or Claude for "a good carpet cleaner in Brisbane," the AI doesn't have a secret list - it pulls from the live web: your Google Business Profile, directory listings, reviews, and clearly-written pages. So the same work that helps Google helps AI. Specifically:</p>
+    <ul>
+      <li><strong>ChatGPT</strong> searches using <em>Bing</em> - which you've just verified, so you're already on the right track</li>
+      <li>The <strong>Local Business tag</strong> (item 3) helps AI understand exactly what you do and where</li>
+      <li><strong>Consistent directory listings</strong> (item 7) are what AI cross-checks to trust you're real</li>
+      <li><strong>Clear FAQ answers</strong> (item 8) are the kind of text AI quotes word-for-word</li>
+      <li><strong>Reviews</strong> (item 5) heavily influence whether AI recommends you over the next business</li>
+    </ul>
+    <p style="margin-bottom:0;">In short: there's no separate "AI setup." Do the items above and you become the business the AI recommends.</p>
+  </div>
+
+  <h2 class="sec">What to expect &amp; when</h2>
+  <p class="sec-sub">Realistic timelines so you know it's working.</p>
+  <div class="timeline">
+    <div class="t-item"><span class="t-when">Immediately</span><br>Title and description changes go live on your site the moment you save them.</div>
+    <div class="t-item"><span class="t-when">Few days to 2 weeks</span><br>Google and Bing re-crawl and start showing your <em>new</em> titles and descriptions in results.</div>
+    <div class="t-item"><span class="t-when">2 to 4 weeks</span><br>Google Business Profile improvements start showing in local/map searches. First new reviews landing.</div>
+    <div class="t-item"><span class="t-when">1 to 3 months</span><br>Steady climb for "carpet cleaning Brisbane"-type searches as reviews, listings, and content build authority. AI assistants begin picking you up.</div>
+  </div>
+
+  <div class="note">
+    <strong>One thing to remember:</strong> SEO is a slow build, not a switch. The website is your foundation - but for a local service business, your <em>Google Business Profile and reviews</em> do the heaviest lifting. Prioritise those and the rest compounds over time.
+  </div>
+
+  <footer>
+    Ace Carpet Cleaning &amp; Pest Control - Website Visibility Audit &amp; Action Plan<br>
+    Questions on any step? Happy to walk you through it.
+  </footer>
+
+</div>
+</div>
+</body>
+</html>
